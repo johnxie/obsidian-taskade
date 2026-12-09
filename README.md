@@ -4,6 +4,10 @@ Import the open tasks of a [Taskade](https://www.taskade.com) project into a not
 
 Taskade is an AI-native workspace where Taskade Genesis turns one prompt into a live, hosted app with AI agents and automations.
 
+![Open tasks of a Taskade project imported into a note as a checklist](./images/import.png)
+
+The images in this README are renders, made from the plugin code with placeholder data. They are not screenshots of the Obsidian app.
+
 ## Commands
 
 Open the command palette and run one of these commands:
@@ -44,6 +48,8 @@ Example result:
 1. In Taskade, open [Settings → API](https://www.taskade.com/settings/api) and create a personal access token.
 2. In Obsidian, open **Settings → Community plugins → Taskade**.
 3. Paste the token in **Personal access token**.
+
+![The Personal access token setting of the plugin](./images/settings.png)
 
 ## Requirements and disclosures
 
