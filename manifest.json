@@ -1,0 +1,10 @@
+{
+	"id": "taskade",
+	"name": "Taskade",
+	"version": "1.0.0",
+	"minAppVersion": "1.13.0",
+	"description": "Import open tasks from a Taskade project as a Markdown checklist, and send selected lines to a Taskade project as tasks.",
+	"author": "John Xie",
+	"authorUrl": "https://github.com/johnxie",
+	"isDesktopOnly": false
+}

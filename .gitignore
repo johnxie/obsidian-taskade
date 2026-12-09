@@ -1,0 +1,14 @@
+# npm
+node_modules
+
+# Build output. The release workflow attaches main.js to the GitHub release.
+main.js
+*.map
+
+# Obsidian plugin data (holds the token when you test in a vault)
+data.json
+
+# Editors and OS files
+.vscode
+.idea
+.DS_Store
